@@ -1,4 +1,4 @@
-# Stroke Prediction (Applied Machine Learning Project 2)
+# Stroke Prediction
 
 This project builds supervised classification models to predict stroke probability from a medical dataset.
 
